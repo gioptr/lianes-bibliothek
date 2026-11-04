@@ -1,0 +1,12 @@
+# Zugangsdaten – niemals ins Git!
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Betriebssystem / Editor
+.DS_Store
+Thumbs.db
+.vscode/

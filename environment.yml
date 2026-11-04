@@ -1,0 +1,13 @@
+name: lianes-lib-env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - streamlit>=1.50      # App-Oberfläche (st.navigation, st.dialog, Auswahllisten mit neuen Einträgen)
+  - sqlalchemy>=2.0      # Verbindung zur Datenbank, text() mit gebundenen Parametern
+  - pymysql              # MySQL-Treiber für Python
+  - cryptography         # braucht PyMySQL für die Anmeldung an MySQL 8 (caching_sha2_password)
+  - pandas               # Tabellen (DataFrames)
+  - altair               # Diagramme in der App
+  - matplotlib           # für das Skript src/ausleihen_pro_monat.py
+  - ipykernel            # für die Notebooks
