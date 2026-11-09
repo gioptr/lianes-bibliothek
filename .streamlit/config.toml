@@ -1,0 +1,29 @@
+# Aussehen und Verhalten der App (wird von Streamlit automatisch gelesen)
+
+[theme]
+base = "light"
+primaryColor = "#2C5E50"              # Leinengrün: Buttons, aktive Elemente
+backgroundColor = "#F4EFE4"           # Papier
+secondaryBackgroundColor = "#FBF8F0"  # Karteikarte: Eingabefelder, Tabellen
+textColor = "#24211D"                 # Tinte
+borderColor = "#D6CCB6"
+baseRadius = "0.3rem"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#23403A"           # dunkles Buchleinen
+secondaryBackgroundColor = "#31544B"
+textColor = "#F4EFE4"
+primaryColor = "#E6CF8E"
+borderColor = "#3F6359"
+
+[client]
+toolbarMode = "minimal"               # kein "Deploy"-Knopf, kein Entwickler-Menü
+showErrorDetails = "none"             # Liane sieht nie einen Traceback
+
+[server]
+enableStaticServing = true            # liefert die Schrift aus dem Ordner static/
+runOnSave = true                      # beim Entwickeln: App lädt neu, sobald eine Datei gespeichert wird
+
+[browser]
+gatherUsageStats = false
